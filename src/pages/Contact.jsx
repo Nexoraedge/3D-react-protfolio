@@ -59,7 +59,7 @@ const Contact = () => {
                     
                     {/* Decorative glowing background blobs (Subtle, warm tones) */}
                     <div className="absolute top-0 -left-20 w-96 h-96 bg-orange-600 rounded-full mix-blend-screen filter blur-[120px] opacity-20 animate-pulse"></div>
-                    <div className="absolute bottom-0 -right-20 w-96 h-96 bg-amber-600 rounded-full mix-blend-screen filter blur-[120px] opacity-20 animate-pulse" style={{ animationDelay: '2s' }}></div>
+                    <div className="absolute bottom-0 -right-20 h-96 bg-amber-600 rounded-full mix-blend-screen filter blur-[120px] opacity-20 animate-pulse" style={{ animationDelay: '2s' }}></div>
 
                     <div className='flex flex-col items-center justify-center p-12 sm:p-20 bg-neutral-900/40 backdrop-blur-3xl border border-white/10 rounded-[3rem] shadow-2xl relative overflow-hidden'>
                         

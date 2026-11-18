@@ -26,36 +26,37 @@ export const navLinks = [
   export const clientReviews = [
     {
       id: 1,
-      name: 'Himanshu Jain',
-      position: 'Owner of Manchaha Restaurant',
-      img: 'assets/him.jpg',
+      name: 'Sanwar Mal Jat',
+      position: 'Co-Founder at DevSia',
+      img: '/assets/review3.png',
       review:
-        'Working with Hardik was a fantastic experience. He delivered us the logo of Manchaha Restaurant with great attention to detail. I highly recommend Hardik for any logo design needs.',
+        'Hardik developed custom property management software for us at DevSia. The platform handles real-time leads, property matching, and automated workflows seamlessly. His technical expertise and delivery speed were outstanding.',
     },
     {
       id: 2,
+      name: 'Anil Goyal',
+      position: 'Founder & Director, Agrawal Properties',
+      img: '/assets/review2.png',
+      review:
+        'Hardik built both our property management software and our official real estate agency website. The software made managing property records and client inquiries effortless. Truly exceptional work and highly recommended!',
+    },
+    {
+      id: 3,
       name: 'Lokesh Jain',
       position: 'Founder of Parshwanath Caterers',
-      img: 'assets/MAMA.JPG',
+      img: '/assets/MAMA.JPG',
       review:
-        "Impressed with Hardik's work on our website. Professional, understood our needs and delivered a great website. Attention to detail and creativity were impressive.",
+        "Impressed with Hardik's work on our website. He crafted a stunning burgundy and cream design that captured our catering brand perfectly. Professional, understood our needs, and delivered a great website.",
     },
-    // {
-    //   id: 3,
-    //   name: '',
-    //   position: 'Project Manager at UrbanTech ',
-    //   img: 'assets/review3.png',
-    //   review:
-    //     'I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.',
-    // },
-    // {
-    //   id: 4,
-    //   name: 'Ether Smith',
-    //   position: 'CEO of BrightStar Enterprises',
-    //   img: 'assets/review4.png',
-    //   review:
-    //     'Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend backend dev are top-notch.',
-    // },
+    {
+      id: 4,
+      name: 'Himanshu Jain',
+      position: 'Owner of Manchaha Restaurant',
+      img: '/assets/him.jpg',
+      review:
+        'Working with Hardik was a fantastic experience. He delivered our brand identity and design with great attention to detail. Fast turnaround, great communication, and top-tier execution.',
+    }
+   
   ];
   
   export const myProjects = [
@@ -105,7 +106,7 @@ export const navLinks = [
       title: 'Ayuniv - Natural Wellness & Elixirs',
       desc: 'A premium wellness sanctuary offering pure, cold-pressed herbal juices and elixirs inspired by Ayurveda. Discover curated wellness boxes for immunity, digestion, and detox.',
       subdesc: 'A robust e-commerce platform built with Next.js, TypeScript, Tailwind CSS, and Supabase. Features AI integration using Gemini and secure Cashfree payment gateways.',
-      href: 'https://ayuniv.in',
+      href: 'https://ecommerce-psi-mauve-21.vercel.app/about',
       texture: '/textures/project/project3.mp4',
       logo: '/Project/logo_ayuniv.png',
       img: '/Project/tests.png',
@@ -141,6 +142,26 @@ export const navLinks = [
         { id: 2, name: 'TypeScript', path: '/assets/typescript.png' },
         { id: 3, name: 'TailwindCSS', path: '/assets/tailwindcss.png' },
         { id: 4, name: 'Supabase', path: '/assets/supabase.png' }
+      ],
+    },
+    {
+      title: 'Parshwanath Caterers - Luxury Catering & Hospitality',
+      desc: 'Jaipur\'s premier catering brand delivering bespoke culinary experiences for luxury weddings, corporate banquets, and grand celebrations. Features curated multi-cuisine menus, event showcase, and seamless inquiry booking.',
+      subdesc: 'Built with Next.js, TypeScript, and Tailwind CSS, featuring an elegant burgundy and cream color theme crafted for high-end hospitality.',
+      href: 'https://parshwanathcaterers.in',
+      texture: '/textures/project/project1.mp4',
+      logo: '/Project/pc-logo.png',
+      img: '/Project/pc-hero.png',
+      logoStyle: {
+        backgroundColor: '#4A0E17',
+        border: '0.2px solid #F5E6D3',
+        boxShadow: '0px 0px 60px 0px #721C284D',
+      },
+      spotlight: '/assets/spotlight1.png',
+      tags: [
+        { id: 1, name: 'Next.js', path: '/assets/nextjs.png' },
+        { id: 2, name: 'TypeScript', path: '/assets/typescript.png' },
+        { id: 3, name: 'TailwindCSS', path: '/assets/tailwindcss.png' },
       ],
     },
     { 

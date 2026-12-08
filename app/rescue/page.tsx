@@ -32,27 +32,28 @@ interface ProofItem {
   readonly title: string;
   readonly tag: string;
   readonly href: string;
-  readonly description: string;
+  readonly plumbing: string;
+  readonly rest: string;
 }
 
 const RESCUE_TIERS: readonly RescueTier[] = [
   {
     title: "48-Hour Blocker Diagnostic",
-    price: "$99–$149",
-    subtitle: "48-hour turnaround · If I can’t fix it, you don’t pay",
+    price: "$20",
+    subtitle: "48-hour turnaround · If I can’t pinpoint it, you don’t pay",
     bestFor:
-      "Founders who want a low-risk way to test working together on one urgent issue first.",
+      "Founders who want a low-risk way to diagnose the root cause and get a clear fix plan first.",
     points: [
       "Full written root-cause diagnostic report for your codebase",
-      "Fix for 1 clear production blocker within 48 hours",
-      "Ideal for a single failing webhook, auth loop, or build error",
-      "Zero upfront risk — you only pay once the fix is verified live",
+      "Pinpoint failing Supabase RLS, auth loops, or webhook errors",
+      "Clear step-by-step fix plan (or quick patch for 1 small blocker)",
+      "Zero upfront risk — only pay once the problem is clearly diagnosed",
     ],
     featured: false,
   },
   {
     title: "5-Day Production Rescue Sprint",
-    price: "$500 Flat",
+    price: "$120–$180",
     subtitle: "5 business days · If I can’t fix it, you don’t pay",
     bestFor:
       "Founders stuck with Lovable, Bolt.new, Cursor, or Replit builds that need to go live this week.",
@@ -69,15 +70,15 @@ const RESCUE_TIERS: readonly RescueTier[] = [
 const SPRINT_STEPS: readonly SprintStep[] = [
   {
     step: "01",
-    title: "Step 1: 10-Min Repo Audit",
+    title: "Step 1: 10-Min Audit",
     description:
-      "Share your error log, Loom video, or repo. I confirm within 10 minutes if I can fix it this week.",
+      "Share your error log, Loom video, or repo. I review your repo/Loom and reply within 4 hours (same day) with a clear fix plan.",
   },
   {
     step: "02",
     title: "Step 2: Pick Diagnostic or Sprint",
     description:
-      "Start with a $99–$149 48-hour single-blocker fix or lock in up to 3 blockers for the 5-day sprint.",
+      "Start with a $20 diagnostic to pinpoint the problem, book the $120–$180 sprint to fix it, or request a custom quote for larger work.",
   },
   {
     step: "03",
@@ -92,43 +93,32 @@ const PRODUCTION_PROOF: readonly ProofItem[] = [
     title: "PropDesk",
     tag: "thepropdesk.in",
     href: "https://thepropdesk.in",
-    description:
-      "B2B real estate CRM built with Next.js, Supabase Auth/DB, smart property matching, WhatsApp PDF sharing, and live PhonePe checkout.",
+    plumbing:
+      "Supabase Auth, Row-Level Security (RLS), and live PhonePe payment webhooks",
+    rest: "powering a B2B real estate CRM with smart property matching and WhatsApp PDF sharing.",
   },
   {
     title: "Ayuniv",
-    tag: "AI E-Commerce · Cashfree",
+    tag: "ecommerce-psi-mauve-21.vercel.app",
     href: "https://ecommerce-psi-mauve-21.vercel.app/about",
-    description:
-      "Full-stack wellness e-commerce platform built with Next.js, TypeScript, Supabase, Gemini AI integration, and secure Cashfree payment gateway.",
-  },
-  {
-    title: "Agrawal Properties",
-    tag: "agrawalpropertys.com",
-    href: "https://agrawalpropertys.com",
-    description:
-      "Real estate agency platform & custom property management system built with Next.js, TypeScript, Tailwind CSS, and Supabase.",
-  },
-  {
-    title: "Parshwanath Caterers",
-    tag: "parshwanathcaterers.in",
-    href: "https://parshwanathcaterers.in",
-    description:
-      "Luxury catering & hospitality web platform with curated multi-cuisine menus, event showcase, and streamlined client inquiry workflows.",
+    plumbing:
+      "Supabase database, Gemini AI API integration, and Cashfree payment gateway webhooks",
+    rest: "for a full-stack Next.js & TypeScript e-commerce platform.",
   },
   {
     title: "TypePilot",
     tag: "gettypepilot.com",
     href: "https://gettypepilot.com",
-    description:
-      "AI writing & keyboard assistant platform built with Next.js, TypeScript, Tailwind CSS, and Supabase.",
+    plumbing: "Supabase Auth/DB, Next.js App Router, and TypeScript API workflows",
+    rest: "behind an AI writing and keyboard assistant.",
   },
   {
     title: "Tone Genie",
     tag: "tone-genie.vercel.app",
     href: "https://tone-genie.vercel.app/",
-    description:
-      "Published AI-powered browser extension and web app using Google Generative AI and Firebase for real-time text enhancement.",
+    plumbing:
+      "Google Gemini API, Firebase auth/storage, and Chrome Extension messaging",
+    rest: "for real-time AI text enhancement across browser tabs.",
   },
 ];
 
@@ -217,8 +207,8 @@ export default function RescuePage() {
             <p className="max-w-2xl text-base leading-relaxed text-[#A1A1AA] sm:text-lg">
               I help founders fix broken Supabase auth/RLS, failing
               Stripe/Razorpay/PhonePe webhooks, and Vercel deployment
-              blockers—with zero upfront risk. Start with a $99–$149 48-hour
-              diagnostic or book the full 5-day sprint.
+              blockers—with zero upfront risk. Start with a $20
+              48-hour diagnostic or book the full 5-day sprint.
             </p>
 
             <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center">
@@ -286,6 +276,17 @@ export default function RescuePage() {
                 </article>
               ))}
             </div>
+
+            <p className="text-xs text-[#A1A1AA]">
+              Need a larger rebuild, full-feature build, or ongoing fixes?{" "}
+              <a
+                href={AUDIT_EMAIL_URL}
+                className="font-medium text-[#D4AF37] underline-offset-4 hover:underline"
+              >
+                Request a customized quote
+              </a>{" "}
+              based on your scope.
+            </p>
           </section>
 
           {/* How It Works */}
@@ -312,6 +313,17 @@ export default function RescuePage() {
                 </div>
               ))}
             </div>
+
+            <p className="text-xs text-[#A1A1AA]">
+              Need a larger rebuild, full-feature build, or ongoing fixes?{" "}
+              <a
+                href={AUDIT_EMAIL_URL}
+                className="font-medium text-[#D4AF37] underline-offset-4 hover:underline"
+              >
+                Request a customized quote
+              </a>{" "}
+              based on your scope.
+            </p>
           </section>
 
           {/* Production Proof */}
@@ -320,7 +332,7 @@ export default function RescuePage() {
               Production Proof
             </h2>
 
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               {PRODUCTION_PROOF.map((item) => (
                 <a
                   key={item.title}
@@ -342,7 +354,10 @@ export default function RescuePage() {
                       {item.tag}
                     </p>
                     <p className="mt-3 text-sm leading-relaxed text-[#A1A1AA]">
-                      {item.description}
+                      <strong className="font-medium text-[#FAFAFA]">
+                        {item.plumbing}
+                      </strong>{" "}
+                      {item.rest}
                     </p>
                   </div>
                 </a>

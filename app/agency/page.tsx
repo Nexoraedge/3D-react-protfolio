@@ -77,7 +77,7 @@ const AGENCY_STEPS: readonly AgencyStep[] = [
     step: "02",
     title: "Step 2: Silent Async Build",
     description:
-      "I build in Next.js, TypeScript, and Supabase behind the scenes—sharing staging links and clean PRs under your brand.",
+      "I build in Next.js, TypeScript, and Supabase behind the scenes—with daily async Loom updates and reliable overlap hours for US, UK, UAE & AU teams.",
   },
   {
     step: "03",
@@ -209,7 +209,7 @@ export default function AgencyPage() {
             </div>
 
             <h1 className="text-3xl font-semibold leading-tight tracking-tight text-[#FAFAFA] sm:text-5xl sm:leading-[1.12]">
-              Your silent Next.js &amp; Supabase engineering team behind the
+              Your silent Next.js &amp; Supabase engineering partner behind the
               scenes.
             </h1>
 
